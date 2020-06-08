@@ -4,6 +4,13 @@ This povider must be placed after
 [```<BrowserRouter />```](https://reacttraining.com/react-router/web/api/BrowserRouter)
 and before you will call ```useChangeRoute()``` hook.  
 It provides you with routing-manager functional and contains routing templates, history and other data.
+## Props
+### ___startPath___
+This prop used to determine start path for history. History is used to make ___fromPath___ not necessary parameter in ```changeRoute()```.
+### ___routeMask___
+Prop used to provide routing-manager with route structure, to allow parsing and smart replacing route parameters.  
+You can use round brackets to determine optional parameters. Example:  
+```/mypage/:id(/:panel)```
 ## Example
 ```
 import {
