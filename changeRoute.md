@@ -11,5 +11,5 @@ Keys in json object must be identical to routeMask params.
 Each key can have 4 states: 
 * __undefined__: do not change this route parameter.
 * __null__: remove this parameter from route, use this with optional params.
-* 'new parameter': replace this parameter with new value (will be converterd to string)
-* '(new parameter)': replace this parameter with new value if this parameter wasn`t declared in last route.
+* __'new parameter'__: replace this parameter with new value (will be converterd to string)
+* __'(new parameter)'__: replace this parameter with new value if this parameter wasn`t declared in last route.
