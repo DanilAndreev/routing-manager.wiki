@@ -15,7 +15,7 @@ This is what this library was made for. You just need to pass routeMask into ```
 Also, you can get route params according to routeMask using ```getRouteParams()```.
 
 ## Topics:
-* [Getting started]()
+* [Getting started](/DanilAndreev/routing-manager/wiki/Getting-started)
 * [Example project]()
 ## Documentation
 * [ChangeRouteProvider]()
