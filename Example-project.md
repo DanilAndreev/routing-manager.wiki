@@ -1,6 +1,6 @@
 # Example project
 ## Task
-We will make simple demo page, which should display __input panel__ or __info panel__, according to route and fill info by __id__.  
+We will make simple demo page, which should display __input panel__ or __info panel__, according to route, and fill info by __id__.  
 ### Route structure
 Lest think about route, it will look like:  
 ```/:id(/:panel)```  
@@ -144,3 +144,15 @@ export default function InputPanel() {
 ```
 * __InputPanel__: component will render some ```<input />``` components and button, which switches panel to __info panel__  
 ```event => changeRoute({panel: 'info'})```
+## Try it
+You can clone this 
+[repository](https://github.com/DanilAndreev/routing-manager)
+locally and try it by yourself.
+### Instruction: 
+1. clone repository with git: https://github.com/DanilAndreev/routing-manager.git
+2. install [npm and Node.js](https://nodejs.org/en/download/)
+3. open terminal in folder, which contains ___package.json___ file. (root of project)
+4. run ```npm install``` command
+5. run ```npm run start``` command
+
+
