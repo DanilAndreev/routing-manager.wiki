@@ -59,7 +59,7 @@ This means, that component __Panels__ will be rendered just when route has id in
 ### InfoList.js
 ```
 import React from "react";
-import {useChangeRoute} from "../components/ChangeRoute";
+import {useChangeRoute} from "routing-manager";
 
 
 const info = [
@@ -94,7 +94,7 @@ Also, if no panel opened, button will open info panel.
 ### InfoPanel.js
 ```
 import React from "react";
-import {useChangeRoute} from "../components/ChangeRoute";
+import {useChangeRoute} from "routing-manager";
 
 
 const info = [
@@ -124,7 +124,7 @@ export default function InfoPanel() {
 ### InputPanel.js
 ```
 import React from "react";
-import {useChangeRoute} from "../components/ChangeRoute";
+import {useChangeRoute} from "routing-manager";
 
 
 export default function InputPanel() {
