@@ -13,3 +13,41 @@ Each key can have 4 states:
 * __null__: remove this parameter from route, use this with optional params.
 * __'new parameter'__: replace this parameter with new value (will be converterd to string)
 * __'(new parameter)'__: replace this parameter with new value if this parameter wasn`t declared in last route.
+## Example
+```
+import {
+    ChangeRouteProvider, 
+    useChangeRoute
+} from "routing-manager";
+import {BrowserRouter} from "react-router-dom";
+
+function Component() {
+    const {changeRotue} = useChangeRoute();
+    return (
+        <>
+            <button onClick={() => useChangeRoute({id: 2, panel: 'options'})}>
+                change id and open panel options
+            </button>
+            <button onClick={() => useChangeRoute({id: 1, panel: null})}>
+                change id and close panel
+            </button>            
+            <button onClick={() => useChangeRoute({panel: null})}>
+                close panel
+            </button>
+            <button onClick={() => useChangeRoute({id: 4, panel: '(settings)'})}>
+                change id and open settings if any other panel isn`t open
+            </button>
+        </>
+    );
+}
+
+function Providers() {
+    return (
+        <BrowserRouter>
+            <ChangeRouteProvider routeMask={`/:id(/:panel)`}>
+                <Component />
+            </ChangeRouteProvider>
+        </BrowserRouter>
+    );
+}
+```
