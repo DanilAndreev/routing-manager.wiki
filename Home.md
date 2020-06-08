@@ -13,3 +13,12 @@ For example, you have route, looks like:
 So, you need to change ___id___ from panel, and do not loose route data, which stands after ___id___.
 This is what this library was made for. You just need to pass routeMask into ```ChangeRouteProvider``` and use ```changeRoute(options)``` to change route. 
 Also, you can get route params according to routeMask using ```getRouteParams()```.
+
+## Topics:
+* [Getting started]()
+* [Example project]()
+## Documentation
+* [ChangeRouteProvider]()
+* [useChangeRoute]()
+  * [changeRoute]()
+  * [getRouteParams]()
