@@ -16,7 +16,7 @@ Also, you can get route params according to routeMask using ```getRouteParams()`
 
 ## Topics:
 * [Getting started](/DanilAndreev/routing-manager/wiki/Getting-started)
-* [Example project]()
+* [Example project](/DanilAndreev/routing-manager/wiki/Example-project)
 ## Documentation
 * [ChangeRouteProvider](/DanilAndreev/routing-manager/wiki/ChangeRouteProvider)
 * [useChangeRoute](/DanilAndreev/routing-manager/wiki/useChangeRoute)
