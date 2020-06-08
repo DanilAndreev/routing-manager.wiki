@@ -1,4 +1,5 @@
 # getRouteParams
+```getRouteParams()``` - function, used to get route parameters.
 ## Prototype 
 ```getRouteParams(url: string)```  
 > Optional parameters in brackets
