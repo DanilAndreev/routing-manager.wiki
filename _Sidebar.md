@@ -1,4 +1,5 @@
 ## Topics:
+* [Home](/DanilAndreev/routing-manager/wiki)
 * [Getting started](/DanilAndreev/routing-manager/wiki/Getting-started)
 * [Example project](/DanilAndreev/routing-manager/wiki/Example-project)
 ## Documentation
