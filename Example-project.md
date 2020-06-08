@@ -121,3 +121,26 @@ export default function InfoPanel() {
 ```
 * __InfoPanel__: component will dispaly info according to ___id___, got from ```getRouteParams()```. Also this is a button, clicking on it will change panel to __input panel__.  
 ```event => changeRoute({panel: 'input'})```
+### InputPanel.js
+```
+import React from "react";
+import {useChangeRoute} from "../components/ChangeRoute";
+
+
+export default function InputPanel() {
+    const {changeRoute} = useChangeRoute();
+    return(
+        <div>
+            <p>
+                <input placeholder={'Input title'}/>
+            </p>
+            <p>
+                <input placeholder={'Input text'}/>
+            </p>
+            <button onClick={event => changeRoute({panel: 'info'})} > Go to info </button>
+        </div>
+    );
+}
+```
+* __InputPanel__: component will render some ```<input />``` components and button, which switches panel to __info panel__  
+```event => changeRoute({panel: 'info'})```
