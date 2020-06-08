@@ -90,4 +90,34 @@ export default function InfoList() {
 * __InfoList__: this component contains list with buttons, created with ___info___ array.
 * __ListItem__: list item with button. It has prop id and text. Route will be changed according to ___id___.  
 Also, if no panel opened, button will open info panel.  
-```event => changeRoute({id, panel: '(info)'})```
+```event => changeRoute({id, panel: '(info)'})```  
+### InfoPanel.js
+```
+import React from "react";
+import {useChangeRoute} from "../components/ChangeRoute";
+
+
+const info = [
+    "Hello, my name is John",
+    "Hello darkness my old friend",
+    "I am superstar"
+]
+
+export default function InfoPanel() {
+    const {getRouteParams, changeRoute} = useChangeRoute();
+    const {id, panel} = getRouteParams();
+    return(
+        <div>
+            <p>
+                {info[id]}
+            </p>
+            <p>
+                We are on panel: {panel} {id}
+            </p>
+            <button onClick={event => changeRoute({panel: 'input'})}> Go to input </button>
+        </div>
+    );
+}
+```
+* __InfoPanel__: component will dispaly info according to ___id___, got from ```getRouteParams()```. Also this is a button, clicking on it will change panel to __input panel__.  
+```event => changeRoute({panel: 'input'})```
