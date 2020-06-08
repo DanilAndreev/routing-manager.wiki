@@ -12,7 +12,7 @@ Prop used to provide routing-manager with route structure, to allow parsing and 
 You can use round brackets to determine optional parameters. Example:  
 ```/mypage/:id(/:panel)```
 ### ___other props___
-Othre props passed directly to RoutingContext.Provider inside ChangeRouteProvider. See 
+Other props passed directly to RoutingContext.Provider inside ChangeRouteProvider. See 
 [React context](https://reactjs.org/docs/context.html)
 ## Example
 ```
