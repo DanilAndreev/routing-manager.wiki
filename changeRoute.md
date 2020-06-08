@@ -2,6 +2,7 @@
 ```changeRoute()``` - function, used to rebuild and apply route.  
 ## Prototype
 ```changeRoute(params: object, [fromPath: string], [method: function]);```  
+> Optional parameters in brackets
 ### Arguments  
 * ___params___: object with information for route rebuild.
 * ___fromPath___: current url, by default - ```window.location.pathname```.
