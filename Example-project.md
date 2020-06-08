@@ -55,4 +55,39 @@ export default function ExampleRouter() {
 * __ExampleRouter__: this component contains __BrowserRouter__, imported as __Router__
 * __Example__: this component contains __Switch__ with __Route__, inside which is stored __Panels__ component.  
 This means, that component __Panels__ will be rendered just when route has id in structure, according to ___path___.
-* __Panels__: this component contains __Switch__, nside which are stored __Routes__ with panels 
+* __Panels__: this component contains __Switch__, inside which are stored __Routes__ with panels 
+### InfoList.js
+```
+import React from "react";
+import {useChangeRoute} from "../components/ChangeRoute";
+
+
+const info = [
+    "Hello, my name is John",
+    "Hello darkness my old friend",
+    "I am superstar"
+]
+
+function ListItem({text, id, ...props}) {
+    const {changeRoute} = useChangeRoute();
+    return (
+        <li>
+            <button onClick={event => changeRoute({id, panel: '(info)'})}> {text} </button>
+        </li>
+    );
+}
+
+export default function InfoList() {
+    return (
+        <div>
+            <ul>
+                {info.map((item, index) => <ListItem id={index.toString()} text={item}/>)}
+            </ul>
+        </div>
+    );
+}
+```
+* __InfoList__: this component contains list with buttons, created with ___info___ array.
+* __ListItem__: list item with button. It has prop id and text. Route will be changed according to ___id___.  
+Also, if no panel opened, button will open info panel.  
+```event => changeRoute({id, panel: '(info)'})```
