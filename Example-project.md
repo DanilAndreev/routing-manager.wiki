@@ -1,4 +1,13 @@
 # Example project
+## Table of contents
+* [Task](#task)
+* [Pages](#pages)
+  * [index.js](#indexjs)
+  * [InfoList.js](#infolistjs)
+  * [InfoPanel.js](#infopaneljs)
+  * [InputPanel.js](#inputpaneljs)
+* [Try it](#try-it)
+  * [Instruction](#instruction)
 ## Task
 We will make simple demo page, which should display __input panel__ or __info panel__, according to route, and fill info by __id__.  
 ### Route structure
