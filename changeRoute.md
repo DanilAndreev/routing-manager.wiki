@@ -5,7 +5,7 @@
 > Optional parameters in brackets
 ### Arguments  
 * ___params___: object with information for route rebuild.
-* ___fromPath___: current url, by default - ```window.location.pathname```.
+* ___fromPath___: current url, by default - ```react-router-dom : location.pathname```.
 * ___method___: function for applying new route, by default - __react-router-dom__ ```history.push```
 ### Building ___params___ object
 Keys in json object must be identical to routeMask params.  
