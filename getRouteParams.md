@@ -6,7 +6,7 @@
 ### Arguments
 * ___url___: current url to parse. Be default - ```window.location.pathname```  
 ## Example  
-```
+```jsx
 import {
     ChangeRouteProvider, 
     useChangeRoute
