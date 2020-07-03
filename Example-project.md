@@ -16,7 +16,7 @@ Lest think about route, it will look like:
 ___panel___ will be optional parameter.
 ## Pages
 ### index.js
-```
+```jsx
 import React from "react";
 import {ChangeRouteProvider} from "routing-manager";
 import {Route, BrowserRouter as Router, Switch, useRouteMatch} from "react-router-dom";
@@ -66,7 +66,7 @@ export default function ExampleRouter() {
 This means, that component __Panels__ will be rendered just when route has id in structure, according to ___path___.
 * __Panels__: this component contains __Switch__, inside which are stored __Routes__ with panels 
 ### InfoList.js
-```
+```jsx
 import React from "react";
 import {useChangeRoute} from "routing-manager";
 
@@ -101,7 +101,7 @@ export default function InfoList() {
 Also, if no panel opened, button will open info panel.  
 ```event => changeRoute({id, panel: '(info)'})```  
 ### InfoPanel.js
-```
+```jsx
 import React from "react";
 import {useChangeRoute} from "routing-manager";
 
@@ -131,7 +131,7 @@ export default function InfoPanel() {
 * __InfoPanel__: component will dispaly info according to ___id___, got from ```getRouteParams()```. Also this is a button, clicking on it will change panel to __input panel__.  
 ```event => changeRoute({panel: 'input'})```
 ### InputPanel.js
-```
+```jsx
 import React from "react";
 import {useChangeRoute} from "routing-manager";
 
