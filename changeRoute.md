@@ -15,7 +15,7 @@ Each key can have 4 states:
 * __'new parameter'__: replace this parameter with new value (will be converterd to string)
 * __'(new parameter)'__: replace this parameter with new value if this parameter wasn`t declared in last route.
 ## Example
-```
+```jsx
 import {
     ChangeRouteProvider, 
     useChangeRoute
