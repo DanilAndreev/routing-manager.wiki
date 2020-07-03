@@ -2,7 +2,7 @@
 ## Installation
 ```npm install routing-manager```
 ## Usage
-```
+```jsx
 import {
     ChangeRouteProvider, 
     usaChangeRoute
