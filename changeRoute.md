@@ -25,7 +25,7 @@ import {BrowserRouter} from "react-router-dom";
 function Component() {
     const {changeRotue} = useChangeRoute();
     return (
-        <>
+        <React.Fragment>
             <button onClick={() => useChangeRoute({id: 2, panel: 'options'})}>
                 change id and open panel options
             </button>
@@ -38,7 +38,7 @@ function Component() {
             <button onClick={() => useChangeRoute({id: 4, panel: '(settings)'})}>
                 change id and open settings if any other panel isn`t open
             </button>
-        </>
+        </React.Fragment>
     );
 }
 
