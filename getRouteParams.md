@@ -4,7 +4,7 @@
 ```getRouteParams([url: string])```  
 > Optional parameters in brackets
 ### Arguments
-* ___url___: current url to parse. Be default - ```window.location.pathname```  
+* ___url___: current url to parse. Be default - ```location.pathname```  
 ## Example  
 ```jsx
 import {
