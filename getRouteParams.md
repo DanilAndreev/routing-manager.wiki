@@ -1,7 +1,7 @@
 # getRouteParams
 ```getRouteParams()``` - function, used to get route parameters.
 ## Prototype 
-```getRouteParams(url: string)```  
+```getRouteParams([url: string])```  
 > Optional parameters in brackets
 ### Arguments
 * ___url___: current url to parse. Be default - ```window.location.pathname```  
