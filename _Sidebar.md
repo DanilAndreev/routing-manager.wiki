@@ -7,3 +7,4 @@
 * [useChangeRoute](/DanilAndreev/routing-manager/wiki/useChangeRoute)
   * [changeRoute](/DanilAndreev/routing-manager/wiki/changeRoute)
   * [getRouteParams](/DanilAndreev/routing-manager/wiki/getRouteParams)
+  * [getQueryParams](/DanilAndreev/routing-manager/wiki/getQueryParams)
