@@ -5,13 +5,13 @@
 ```jsx
 import {
     ChangeRouteProvider, 
-    usaChangeRoute
+    useChangeRoute
 } from "../components/ChangeRoute";
 
 ...
 
 function Component() {
-    const {changeRoute, getRouteParams} = usaChangeRoute();
+    const {changeRoute, getRouteParams} = useChangeRoute();
     ...
     return(
         ...
